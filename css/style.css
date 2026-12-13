@@ -78,24 +78,27 @@ main {
 .hero button {
   margin-top: 25px;
   padding: 12px 30px;
-  background-color: #3b2b2b;
+  background-color: #b08d57;
   color: white;
   border-radius: 25px;
   font-size: 16px;
   cursor: pointer;
 }
 .hero button:hover {
-  background-color: #b08d57;
+  background-color: #8f6f42;
 }
 .services {
   width: 90%;
   margin: 50px auto;
   text-align: center;
 }
-
+.services-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
 .services article {
-  display: inline-block;
-  width: 250px;
+  width: 260px;
   margin: 20px;
   background-color: #f8ece5;
   padding: 20px;
@@ -103,6 +106,7 @@ main {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   transition: 0.3s;
   vertical-align: top;
+  flex: 1 1 15%;
 }
 
 .services article:hover {
@@ -287,4 +291,22 @@ main {
 
 .register-box button:hover {
   background-color: #8f6f42;
+}
+@media (max-width: 768px) {
+  header {
+    padding: 15px;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  .login-box,
+  .register-box {
+    width: 90%;
+  }
+
+  .hero {
+    padding: 60px 20px;
+  }
 }
