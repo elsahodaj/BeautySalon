@@ -63,30 +63,58 @@ main {
 }
 
 .hero {
-  text-align: center;
-  padding: 140px 20px;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 100px 60px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("../images/home.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
-.hero h1 {
-  font-size: 40px;
+.hero-text {
+  width: 50%;
+  color: rgb(162, 141, 141);
+}
+
+.hero-text h1 {
+  font-size: 55px;
+  color: #fff;
   margin-bottom: 15px;
 }
 
-.hero p {
-  font-size: 18px;
+.hero-text h2 {
+  font-size: 30px;
+  color: #ecdacc;
+  font-style: italic;
+  margin-bottom: 20px;
 }
-.hero button {
-  margin-top: 25px;
-  padding: 12px 30px;
+
+.hero-text p {
+  font-size: 18px;
+  line-height: 1;
+  margin-bottom: 30px;
+  color: white;
+}
+.btn {
+  display: inline-block;
   background-color: #b08d57;
   color: white;
+  padding: 14px 30px;
+  text-decoration: none;
   border-radius: 25px;
-  font-size: 16px;
-  cursor: pointer;
 }
-.hero button:hover {
+
+.btn:hover {
   background-color: #8f6f42;
 }
+
 .services {
   width: 90%;
   margin: 50px auto;
@@ -311,19 +339,36 @@ main {
     padding: 60px 20px;
   }
 }
+.slider {
+  width: 750px;
+  height: 350px;
+  margin: 10px auto 30px;
+  overflow: visible;
+  border-radius: 15px;
+}
 
 .slider img {
-    width: 500px;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 10px;
+  width: 600px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
 }
 
 .slider button {
-    background-color: #d88ca0;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    margin: 10px;
-    cursor: pointer;
+  width: 120px;
+  height: 45px;
+  background-color: #b08d57;
+  color: white;
+  border: none;
+  padding: 5px 15px;
+  margin: 8px 8px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.slider button:hover {
+  background-color: #8f6f3f;
+  transform: scale(1.05);
 }
